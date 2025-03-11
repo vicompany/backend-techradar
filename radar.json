@@ -1,0 +1,275 @@
+[
+  {
+    "name": ".NET (latest stable) & ASP.NET Core",
+    "ring": "adopt",
+    "quadrant": "Languages & Frameworks",
+    "isNew": "false",
+    "description": "<p>By default we use the latest stable version of .NET (at this moment either .NET 8 of .NET 9), often in combination with ASP.NET Core."
+  },
+  {
+    "name": ".NET Core Dependency injection",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>The standard .NET Core DI is all we need. We abstain from using 3rd-party DI frameworks.</p>"
+  },
+  {
+    "name": "Azure DevOps",
+    "ring": "adopt",
+    "quadrant": "Platforms",
+    "isNew": "false",
+    "description": "<p>Main platform to manage code and deployments. Going forward, we prefer using YAML to configure both build and release pipelines over de classic UI editor.</p>"
+  },
+  {
+    "name": "Azure functions",
+    "ring": "hold",
+    "quadrant": "Platforms",
+    "isNew": "false",
+    "description": "<p>Azure functions can be writen by backend but, as of now, we don't see any added value of using them over an API. The Capacitator-project was a trial and wasn't efficient. Azure functions have currently for us no extra value in comparison to Docker hosted projects.</p>"
+  },
+  {
+    "name": "Behaviour Driven Development(BDD) with SpecFlow",
+    "ring": "trial",
+    "quadrant": "Languages & Frameworks",
+    "isNew": "false",
+    "description": "<p>BDD helps specifying complex behavior in relatively simple scripts. These scripts are written in Gherkin and are easy to write and read for any project stakeholder. Lastly, the specificiations can be directly used in unit tests so it can be proved with your implementation</p><a href=\"mailto:casper@vicompany.nl\">Contact</a><br/><a href=\"https://specflow.org/\" target=\"_blank\">Read more</a>"
+  },
+  {
+    "name": "C#",
+    "ring": "adopt",
+    "quadrant": "Languages & Frameworks",
+    "isNew": "false",
+    "description": "<p>We create solutions for business problems with C#. Know your tools to deliver top notch solutions.</p>"
+  },
+  {
+    "name": "Coverlet.Collector",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Used to provide Azure Devops and SonarQube with code coverage information generated from unit tests.</p>"
+  },
+  {
+    "name": "Cypress",
+    "ring": "hold",
+    "quadrant": "Tools",
+    "isNew": "true",
+    "description": "<p>Cypress lets you write scripts to test your solution End-2-End. We had trials with writing End-2-End in multiple projects, one of them being Alloq. However, keeping these tests up-to-date is too much extra work for developers when also having to write features with Unit tests and Integration tests. For now, this technique is on hold. We feel that writing and maintaining these kind of End-2-End tests would be more suited for a dedicated test/QA engineer.</p>"
+  },
+  {
+    "name": "Dapper",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Dapper is a package that provides a micro-ORM. We like to use Dapper over Entity framework when the latter fails to deliver the required performance or when more fine grained control is needed over the executed SQL.</p>"
+  },  
+  {
+    "name": "Entity Framework",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Entity Framework is our default way of communicating with a SQL server database. Using EF migrations to keep code and database alligned. Entity framework had a bad name regarding performance but that has been solved in latest releases. We do urge to keep the relations in your model shallow in order to ensure performance.</p>"
+  },
+  {
+    "name": "EPiServer / Optimizely",
+    "ring": "hold",
+    "quadrant": "Tools",
+    "isNew": "false",
+    "description": "<p>EPiServer is an enterprise level CMS we use for BNP ETS. It's quite eleborate and expensive. Since version 12 they are compatible with .NET Core. However, we decided to not use EPiServer for new projects.</p>"
+  },
+  {
+    "name": "Eventflow",
+    "ring": "assess",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Event sourcing is a good practice. Creating a system for this is tedious and has a lots of difficult parts. A more broadly used package could be an option over writing this type of functionality ourselves.</p><a href=\"https://github.com/eventflow/EventFlow\">Read more</a>"
+  },
+  {
+    "name": "Functional programming",
+    "ring": "adopt",
+    "quadrant": "Languages & Frameworks",
+    "isNew": "false",
+    "description": "<p>Functional programming patterns make code less error-prone by minimizing side-effects. Also, reading functional style code is easier as it puts more emphasis on the logic matters by omitting boilerplate code. </p>"
+  },
+  {
+    "name": "GraphQL",
+    "ring": "trial",
+    "quadrant": "Languages & Frameworks",
+    "isNew": "true",
+    "description": "<p>GraphQL is an data exchange mechanism that allows clients to query only the data they require, solving the under- and overfetching problem that REST APIs can suffer from. However, this doesn't mean that classic REST APIs should not be used as the effectiveness of GraphQL is use-case dependent.</p>"
+  },
+  {
+    "name": "HangFire",
+    "ring": "adopt",
+    "quadrant": "Tools",
+    "isNew": "false",
+    "description": "<p>HangFire is a job scheduling framework that lets you offload work to background tasks or schedule recurring jobs, both with little overhead. HangFire is well documented C# library and includes a dashboard for job metrics and management. </p><a href=\"https://www.hangfire.io/\" target=\"_blank\">Read more</a>"
+  },
+  {
+    "name": "Kubernetes & Kustomize",
+    "ring": "adopt",
+    "quadrant": "Platforms",
+    "isNew": "false",
+    "description": "<p>Our modern applications are all hosted in Kubernetes clusters, using Kustomize to keep our configuration readable and manageable.</p>"
+  },
+  {
+    "name": "Lamar/JasperFx",
+    "ring": "hold",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>This package offers Dependency Injection. To steamline our projects, we chose to use the default Microsoft DI and banning the use of other DI frameworks, including this one.</p>"
+  },
+  {
+    "name": "Language-Ext (v4)",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Language-Ext provides a lot of functionality related to functional programming in C#. It is used in multiple projects. It has very powerful features allowing developers to precisely express intent. Some features of this library have the risk of making a codebase quite complicated to work with when not very familiar with FP. Please consult our documentation on the usage of Language-Ext.</p><a href=\"https://github.com/louthy/language-ext\">Read more</a>"
+  },
+  {
+    "name": "MinIO",
+    "ring": "adopt",
+    "quadrant": "Tools",
+    "isNew": "false",
+    "description": "<p>Storing files to disk when hosting on-premise is done via MinIO. Minio has an official NuGet-package but the implementation isn't great. But since MinIO follows the S3 protocol, the Amazon S3 client package can also be used.</p>"
+  },
+  {
+    "name": "Moq",
+    "ring": "hold",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Recently Moq has changed their monetization strategy by passing private user info when using the package. Usage 4.18.4 and below is allowed, but please migrate (if possible) to NSubstitute. More information on this can be found on our documentation platform.</p>"
+  },
+  {
+    "name": "Newtonsoft.Json",
+    "ring": "hold",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Since System.Text.Json became a first-class citizen of the .NET framework we don't want to use an external package. Newtonsoft.Json should only be used in your project if another dependency requires it or if System.Text.Json doesn't provide the required functionality.</p>"
+  },
+  {
+    "name": "NSubstitute",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>The one and only package to mock dependencies when unit testing.</p>"
+  },
+  {
+    "name": "Orleans",
+    "ring": "assess",
+    "quadrant": "Tools",
+    "isNew": "false",
+    "description": "<p>Orleans is an actor model developed by Microsoft. We used this in the past. However, the use case is limited and correct application of Orleans is hard. Please consider and discuss when planning on using this.</p><a href=\"https://learn.microsoft.com/nl-nl/dotnet/orleans//\" target=\"_blank\">Read more</a>"
+  },
+  {
+    "name": "Polly",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>If you want to retry operations in your application, use Polly.</p>"
+  },
+  {
+    "name": "RestSharp, Refit or any HTTP package",
+    "ring": "hold",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>RestSharp, Refit or any HTTP package might be wonderfull packages but don't provide a noticable advantage compared to the default HTTP client.</p>"
+  },
+  {
+    "name": "Rider",
+    "ring": "adopt",
+    "quadrant": "Tools",
+    "isNew": "false",
+    "description": "<p>The C# IDE of JetBrains is a valid alternative to Visual Studio. It is used by a large group of developers within VI. Rider is more light-weight and is faster than VS. Still, some might prefer VS due to familiarity.</p>"
+  },
+  {
+    "name": "Roslyn Analysers & Source Generators",
+    "ring": "adopt",
+    "quadrant": "Tools",
+    "isNew": "false",
+    "description": "<p>The Microsoft Roslyn platform provides ways to analyse and generate code. Some projects already use custom analysers and in the past we created our own code generation tool. Using code generators for boilerplate reduces the chance of introducing errors. Multiple Source Generators and Analyzers for common use-cases can be found in the VI Core repository.</p>"
+  },
+  {
+    "name": "Scrutor",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Since the default DI provided by Microsoft doesn't implement assembly scanning, we recommend Scrutor for this.</p><a href=\"https://github.com/khellang/Scrutor\">Read more</a>"
+  },
+  {
+    "name": "Seq",
+    "ring": "adopt",
+    "quadrant": "Tools",
+    "isNew": "false",
+    "description": "<p>Seq is our to view and query logs. Every environment has it's own corresponding Seq environment.</p>"
+  },
+  {
+    "name": "Serilog",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Our default package to provide logging functionality. Used in combination with Seq. (see Tools)</p>"
+  },
+  {
+    "name": "XUnit + Shouldly",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Unit testing should be at the heart of any project and validates the code you write and signals regression over time. The choices for testrunner and asserter are XUnit and Shouldly, respectively.</p><a href=\"https://github.com/shouldly/shouldly\" target=\"_blank\">Read more</a>"
+  },
+  {
+    "name": "SQL",
+    "ring": "adopt",
+    "quadrant": "Languages & Frameworks",
+    "isNew": "false",
+    "description": "<p>SQL is our main language for all database queries. It doesn't matter if you're working with MS SQL Server, Maria DB or Postgres. SQL is the common denominator. See also <i>Entity framework</i> and <i>Dapper</i></p>"
+  },
+  {
+    "name": "Terraform",
+    "ring": "assess",
+    "quadrant": "Tools",
+    "isNew": "true",
+    "description": "<p>Terraform is used in a hosting-only project at VI. Still, it might be a great to apply Infrastructure as Code for Azure or any other cloud/hosting.</p><a href=\"https://www.terraform.io/\" target=\"_blank\">Read more</a>"
+  },
+  {
+    "name": "VICompany.EventSourcing",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Our own event sourcing system used in Alloq. Soon to be merged into VI Core.</p>"
+  },
+  {
+    "name": "VICompany.Visor.Option",
+    "ring": "hold",
+    "quadrant": "Packages",
+    "isNew": "false",
+    "description": "<p>Our own package to provide an Option<T> type. This package has been replaced by Language-Ext due to the latter having way more functionality around Options and other Monads.</p>"
+  }, 
+  {
+    "name": "Visual Studio",
+    "ring": "adopt",
+    "quadrant": "Tools",
+    "isNew": "false",
+    "description": "<p>Visual Studio is Microsofts main IDE when developing with C# and .NET.</p>"
+  },
+  {
+    "name": "VI Core",
+    "ring": "adopt",
+    "quadrant": "Packages",
+    "isNew": "true",
+    "description": "<p>Our internal repository for providing generic functionality for other projects to leverage.</p>"
+  },
+  {
+    "name": "Github Copilot",
+    "ring": "trial",
+    "quadrant": "tools",
+    "isNew": "true",
+    "description": "AI pair programmer"
+  },
+  {
+    "name": "Azure Entra ID (formerly known as Azure AD)",
+    "ring": "adopt",
+    "quadrant": "techniques",
+    "isNew": "false",
+    "description": "Microsoft Entra ID is a cloud-based identity and access management service."
+  }
+]
