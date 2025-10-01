@@ -155,7 +155,7 @@
   },
   {
     "name": "Orleans",
-    "ring": "assess",
+    "ring": "hold",
     "quadrant": "Tools",
     "isNew": "false",
     "description": "<p>Orleans is an actor model developed by Microsoft. We used this in the past. However, the use case is limited and correct application of Orleans is hard. Please consider and discuss when planning on using this.</p><a href=\"https://learn.microsoft.com/nl-nl/dotnet/orleans//\" target=\"_blank\">Read more</a>"
